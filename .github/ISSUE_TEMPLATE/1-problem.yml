@@ -1,6 +1,6 @@
 name: Report a problem
 description: Something doesn't work, looks wrong, or says the wrong thing.
-labels: ["problem"]
+labels: ["bug"]
 body:
   - type: markdown
     attributes:

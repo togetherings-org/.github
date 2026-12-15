@@ -1,6 +1,6 @@
 name: Suggest an idea
 description: A new game, a new lesson or map, or a way to make something better.
-labels: ["idea"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
