@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Plans and ideas for all the games
+    url: https://github.com/togetherings-org/plans/issues
+    about: See what's being worked on, and share ideas that aren't about one game.
+  - name: Play the games
+    url: https://faya.togetherings.org/
+    about: Every Faya game and tool, ready to play in your browser.

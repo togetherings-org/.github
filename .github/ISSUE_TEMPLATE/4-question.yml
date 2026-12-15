@@ -1,0 +1,28 @@
+name: Ask a question
+description: How to use or set up a game, or anything else you'd like to know.
+labels: ["question"]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Which game or tool is it about?
+      description: Leave this empty if it's about all of them.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to know?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where are you using it, or planning to?
+      multiple: true
+      options:
+        - On the website (faya.togetherings.org)
+        - In Kolibri
+        - On an Edugame Hub games page
+        - In Moodle or another learning system
+        - On RACHEL
+        - From a downloaded zip, without the internet
+        - Somewhere else
