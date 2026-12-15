@@ -1,0 +1,42 @@
+name: Offer a translation
+description: Help a game speak your language, or improve a translation that's already there.
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Each game says which languages it has. Before a new language is added, we'll talk with you about
+        how much there is to translate and how to check it, so please don't start translating yet.
+  - type: input
+    id: game
+    attributes:
+      label: Which game or tool?
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Which language?
+      description: Include where it's spoken if that matters, for example Portuguese as written in Portugal or in Brazil.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to do?
+      options:
+        - Translate a game into a new language
+        - Check a translation that's waiting for review
+        - Fix mistakes in a translation
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: About you
+      description: How well do you know the language? Have you translated before? (Anything you're happy to share.)
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: For a fix, say where the mistake is and what it should say.

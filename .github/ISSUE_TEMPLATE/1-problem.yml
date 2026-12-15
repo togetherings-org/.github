@@ -1,0 +1,58 @@
+name: Report a problem
+description: Something doesn't work, looks wrong, or says the wrong thing.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. The more you can say about what happened, the easier it is to fix.
+  - type: input
+    id: game
+    attributes:
+      label: Which game or tool?
+      description: For example LIT, Singe Maps, or Talking Pages. Add the lesson or map if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see? What did you expect to see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it happen?
+      description: The steps that lead to the problem, one per line.
+      placeholder: |
+        1. Open the World map
+        2. Choose Capitals
+        3. ...
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you playing?
+      multiple: true
+      options:
+        - On the website (faya.togetherings.org)
+        - In Kolibri
+        - On an Edugame Hub games page
+        - In Moodle or another learning system
+        - On RACHEL
+        - From a downloaded zip, without the internet
+        - Somewhere else
+  - type: input
+    id: device
+    attributes:
+      label: Which device and browser?
+      description: For example an Android phone with Chrome, or a Windows laptop with Firefox.
+  - type: input
+    id: language
+    attributes:
+      label: Which language was the game in?
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Screenshots help a lot. You can paste or drag them in here.

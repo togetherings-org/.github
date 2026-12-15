@@ -1,0 +1,29 @@
+name: Suggest an idea
+description: A new game, a new lesson or map, or a way to make something better.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear it. Ideas can be big or small.
+  - type: input
+    id: game
+    attributes:
+      label: Which game or tool is it for?
+      description: Leave this empty if it's a new game or something for all of them.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who would it help, and how?
+      description: For example learners who are just starting, people playing on phones, or groups playing together.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Links, pictures, or examples from other games all help.
