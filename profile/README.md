@@ -28,7 +28,7 @@ BeaconHunt, Wiki BLAZE, and Smoke Signals play on an Edugame Hub server.
 
 | Tool | What it does | |
 |---|---|---|
-| **Talking Pages** | Books you read and hear at the same time, with each word lit up as it's read | [Try it](https://faya.togetherings.org/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
+| **Talking Pages** | Books you read and hear at the same time | [Try it](https://faya.togetherings.org/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
 | **Faya Digital Skills** | Lessons for using phones and computers, on a pretend phone and computer | [Try it](https://faya.togetherings.org/digital-skills/) · [Code](https://github.com/togetherings-org/digital-skills) |
 
 ## Make your own games
