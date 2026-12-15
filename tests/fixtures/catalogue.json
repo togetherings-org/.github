@@ -1,0 +1,782 @@
+{
+ "name": "Faya Games",
+ "url": "https://faya.togetherings.org/",
+ "categories": [
+  {
+   "id": "lesson",
+   "en": "Lessons",
+   "fr": "Leçons"
+  },
+  {
+   "id": "game",
+   "en": "Games",
+   "fr": "Jeux"
+  },
+  {
+   "id": "tool",
+   "en": "Tools",
+   "fr": "Outils"
+  }
+ ],
+ "shelves": [
+  {
+   "id": "reading",
+   "en": "Reading and writing",
+   "fr": "Lecture et écriture",
+   "kolibri": [
+    "reading_and_writing",
+    "reading_comprehension",
+    "literacy",
+    "literature",
+    "writing"
+   ]
+  },
+  {
+   "id": "geography",
+   "en": "Geography",
+   "fr": "Géographie",
+   "kolibri": [
+    "social_sciences"
+   ]
+  },
+  {
+   "id": "maths",
+   "en": "Maths and time",
+   "fr": "Mathématiques et heure",
+   "kolibri": [
+    "mathematics",
+    "numeracy",
+    "arithmetic",
+    "algebra",
+    "geometry",
+    "statistics",
+    "calculus"
+   ]
+  },
+  {
+   "id": "music",
+   "en": "Music",
+   "fr": "Musique",
+   "kolibri": [
+    "music"
+   ]
+  },
+  {
+   "id": "computers",
+   "en": "Computers",
+   "fr": "Informatique",
+   "kolibri": [
+    "digital_literacy",
+    "programming",
+    "computer_science",
+    "web_design",
+    "tools_and_software_training"
+   ]
+  },
+  {
+   "id": "money",
+   "en": "Money and life skills",
+   "fr": "Argent et vie quotidienne",
+   "kolibri": [
+    "financial_literacy",
+    "entrepreneurship",
+    "daily_life"
+   ]
+  },
+  {
+   "id": "play",
+   "en": "Art and play",
+   "fr": "Art et jeux",
+   "kolibri": [
+    "visual_art",
+    "arts",
+    "logic_and_critical_thinking",
+    "drama",
+    "dance"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "id": "sierra-leone",
+   "en": "Sierra Leone",
+   "fr": "Sierra Leone"
+  },
+  {
+   "id": "our-world",
+   "en": "Our world",
+   "fr": "Notre monde"
+  },
+  {
+   "id": "computers",
+   "en": "Computers",
+   "fr": "Informatique"
+  },
+  {
+   "id": "money",
+   "en": "Money",
+   "fr": "Argent"
+  }
+ ],
+ "items": [
+  {
+   "id": "lit",
+   "repo": "lit",
+   "kind": "game",
+   "category": "lesson",
+   "type": "scored",
+   "title": {
+    "en": "LIT: Lessons In Typing",
+    "fr": "LIT : leçons de frappe"
+   },
+   "subtitle": {
+    "en": "Typing lessons",
+    "fr": "Leçons de dactylographie"
+   },
+   "description": {
+    "en": "Learn to touch type, one lesson at a time.",
+    "fr": "Apprenez à taper sans regarder, une leçon à la fois."
+   },
+   "languages": [
+    "en",
+    "en-GB",
+    "fr",
+    "es-la",
+    "en-gallium"
+   ],
+   "shelves": [
+    "computers"
+   ],
+   "themes": [
+    "computers"
+   ],
+   "kolibri": {
+    "categories": [
+     "digital_literacy"
+    ],
+    "activities": [
+     "practice"
+    ]
+   },
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/lit",
+   "players": "solo",
+   "version": "0.26.0",
+   "color": "#1c3557",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/lit/"
+  },
+  {
+   "id": "digital-skills",
+   "repo": "digital-skills",
+   "kind": "game",
+   "category": "lesson",
+   "type": "scored",
+   "title": {
+    "en": "Faya Digital Skills",
+    "fr": "Faya Digital Skills"
+   },
+   "subtitle": {
+    "en": "Phone and computer lessons",
+    "fr": "Leçons sur le téléphone et l’ordinateur"
+   },
+   "description": {
+    "en": "Learn to use phones and computers, step by step, on a pretend phone and computer: first steps, files, the web, and spotting scams.",
+    "fr": "Apprends à utiliser les téléphones et les ordinateurs, pas à pas, sur un faux téléphone et un faux ordinateur : premiers pas, fichiers, le web, et repérer les arnaques."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "computers"
+   ],
+   "themes": [
+    "computers"
+   ],
+   "kolibri": {
+    "categories": [
+     "digital_literacy"
+    ],
+    "activities": [
+     "practice"
+    ]
+   },
+   "try_next": [
+    "lit"
+   ],
+   "repo_url": "https://github.com/togetherings-org/digital-skills",
+   "players": "solo",
+   "version": "0.7.0",
+   "color": "#1e6b46",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/digital-skills/",
+   "icon": "https://faya.togetherings.org/icons/digital-skills.svg"
+  },
+  {
+   "id": "wick",
+   "repo": "wick",
+   "kind": "game",
+   "category": "lesson",
+   "type": "scored",
+   "title": {
+    "en": "WICK: Workshops in Clock Knowledge",
+    "fr": "WICK : ateliers pour lire l'heure"
+   },
+   "subtitle": {
+    "en": "Telling the time",
+    "fr": "Lire l’heure"
+   },
+   "description": {
+    "en": "Learn to read a clock with hands, one step at a time.",
+    "fr": "Apprends à lire l'heure sur une horloge à aiguilles, pas à pas."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "maths"
+   ],
+   "themes": [],
+   "kolibri": {
+    "categories": [
+     "numeracy"
+    ],
+    "activities": [
+     "practice"
+    ]
+   },
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/wick",
+   "players": "solo",
+   "version": "0.1.1",
+   "color": "#b5541c",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/wick/",
+   "icon": "https://faya.togetherings.org/icons/wick.svg"
+  },
+  {
+   "id": "flame",
+   "repo": "flame",
+   "kind": "game",
+   "category": "lesson",
+   "type": "scored",
+   "title": {
+    "en": "Flame Music",
+    "fr": "Musique Flame"
+   },
+   "subtitle": {
+    "en": "Reading music",
+    "fr": "Lire la musique"
+   },
+   "description": {
+    "en": "Learn to read music, from rhythms to notes on the staff and key signatures, and play what you read.",
+    "fr": "Apprends à lire la musique, des rythmes jusqu'aux notes sur la portée et aux armures, et joue ce que tu lis."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "music"
+   ],
+   "themes": [],
+   "kolibri": {
+    "categories": [
+     "music"
+    ],
+    "activities": [
+     "practice",
+     "listen"
+    ]
+   },
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/flame",
+   "players": "solo",
+   "version": "0.6.0",
+   "color": "#c2410c",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/flame/",
+   "icon": "https://faya.togetherings.org/icons/flame.svg"
+  },
+  {
+   "id": "sparkle",
+   "repo": "sparkle",
+   "kind": "game",
+   "category": "game",
+   "type": "scored",
+   "title": {
+    "en": "Sparkle",
+    "fr": "Sparkle"
+   },
+   "subtitle": {
+    "en": "Daily word puzzle",
+    "fr": "Mot du jour à deviner"
+   },
+   "description": {
+    "en": "Guess the hidden word using letter clues. One new word a day, plus practice words.",
+    "fr": "Trouve le mot caché grâce aux indices des lettres. Un nouveau mot chaque jour, et des mots pour t'entraîner."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "reading"
+   ],
+   "themes": [],
+   "kolibri": {
+    "categories": [
+     "reading_and_writing"
+    ],
+    "activities": [
+     "practice"
+    ]
+   },
+   "try_next": [
+    "talking-pages",
+    "wiki-blaze"
+   ],
+   "repo_url": "https://github.com/togetherings-org/sparkle",
+   "players": "solo",
+   "version": "0.2.0",
+   "color": "#007A58",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/sparkle/",
+   "icon": "https://faya.togetherings.org/icons/sparkle.svg"
+  },
+  {
+   "id": "wiki-blaze",
+   "repo": "edugame-hub",
+   "kind": "game",
+   "category": "game",
+   "type": "server",
+   "title": {
+    "en": "Wiki BLAZE",
+    "fr": "Wiki BLAZE"
+   },
+   "subtitle": {
+    "en": "Wikipedia link race",
+    "fr": "Course de liens sur Wikipédia"
+   },
+   "description": {
+    "en": "Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can.",
+    "fr": "Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can."
+   },
+   "languages": [
+    "en"
+   ],
+   "shelves": [
+    "reading"
+   ],
+   "themes": [
+    "our-world"
+   ],
+   "kolibri": {
+    "categories": [
+     "reading_comprehension"
+    ],
+    "activities": [
+     "explore",
+     "read"
+    ]
+   },
+   "try_next": [
+    "beacon-hunt"
+   ],
+   "repo_url": "https://github.com/togetherings-org/edugame-hub",
+   "players": "solo",
+   "version": "0.2.0",
+   "color": "#c2410c",
+   "license": "MIT",
+   "icon": "https://faya.togetherings.org/icons/wiki-blaze.svg"
+  },
+  {
+   "id": "singe",
+   "repo": "singe",
+   "kind": "game",
+   "category": "game",
+   "type": "scored",
+   "title": {
+    "en": "Singe Maps",
+    "fr": "Cartes Singe"
+   },
+   "subtitle": {
+    "en": "Map game",
+    "fr": "Jeu de cartes"
+   },
+   "description": {
+    "en": "Find regions, capitals, and flags on maps.",
+    "fr": "Trouvez des régions, des capitales et des drapeaux sur des cartes."
+   },
+   "languages": [
+    "en",
+    "fr",
+    "es",
+    "pt",
+    "pt-BR",
+    "sw",
+    "id"
+   ],
+   "shelves": [
+    "geography"
+   ],
+   "themes": [
+    "sierra-leone",
+    "our-world"
+   ],
+   "kolibri": {
+    "categories": [
+     "social_sciences"
+    ],
+    "activities": [
+     "practice",
+     "explore"
+    ]
+   },
+   "try_next": [
+    "beacon-hunt"
+   ],
+   "repo_url": "https://github.com/togetherings-org/singe",
+   "players": "solo",
+   "version": "0.7.1",
+   "color": "#2d5d8a",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/singe/",
+   "icon": "https://faya.togetherings.org/icons/singe.svg"
+  },
+  {
+   "id": "beacon-hunt",
+   "repo": "beacon-hunt",
+   "kind": "game",
+   "category": "game",
+   "type": "server",
+   "title": {
+    "en": "BeaconHunt",
+    "fr": "BeaconHunt"
+   },
+   "subtitle": {
+    "en": "Street photo guessing game",
+    "fr": "Devinez le lieu d’une photo de rue"
+   },
+   "description": {
+    "en": "Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in.",
+    "fr": "Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in."
+   },
+   "languages": [
+    "en"
+   ],
+   "shelves": [
+    "geography"
+   ],
+   "themes": [
+    "our-world"
+   ],
+   "kolibri": {
+    "categories": [
+     "social_sciences"
+    ],
+    "activities": [
+     "explore"
+    ]
+   },
+   "try_next": [
+    "singe"
+   ],
+   "repo_url": "https://github.com/togetherings-org/beacon-hunt",
+   "players": "solo",
+   "version": "0.1.0",
+   "color": "#f5a524",
+   "icon": "https://faya.togetherings.org/icons/beacon-hunt.svg"
+  },
+  {
+   "id": "bobo-na-mi",
+   "repo": "bobo-na-mi",
+   "kind": "game",
+   "category": "game",
+   "type": "saved",
+   "title": {
+    "en": "Bobo na Mi",
+    "fr": "Bobo na Mi"
+   },
+   "subtitle": {
+    "en": "Word puzzles in Krio",
+    "fr": "Casse-têtes de mots en krio"
+   },
+   "description": {
+    "en": "Push Krio words to change the rules, then reach the flag. A puzzle game inspired by Baba Is You.",
+    "fr": "Pousse des mots en krio pour changer les règles, puis atteins le drapeau. Un jeu de réflexion inspiré de Baba Is You."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "play"
+   ],
+   "themes": [
+    "sierra-leone"
+   ],
+   "kolibri": {
+    "categories": [
+     "logic_and_critical_thinking",
+     "language_learning"
+    ],
+    "activities": [
+     "explore"
+    ]
+   },
+   "try_next": [
+    "sparkle"
+   ],
+   "repo_url": "https://github.com/togetherings-org/bobo-na-mi",
+   "players": "solo",
+   "version": "0.2.0",
+   "color": "#ff7eb6",
+   "license": "Code: MIT. Art: Petixel packs, used under licence (not for reuse or AI training).",
+   "site": "https://faya.togetherings.org/bobo-na-mi/",
+   "icon": "https://faya.togetherings.org/icons/bobo-na-mi.svg"
+  },
+  {
+   "id": "plenty-heaps",
+   "repo": "plenty-heaps",
+   "kind": "game",
+   "category": "game",
+   "type": "saved",
+   "title": {
+    "en": "Plenty Heaps",
+    "fr": "Plenty Heaps"
+   },
+   "subtitle": {
+    "en": "Farming game",
+    "fr": ""
+   },
+   "description": {
+    "en": "Grow crops on heaps, sell your harvest for cowries, and get to know the people of a seaside village. Your farm is saved.",
+    "fr": "Grow crops on heaps, sell your harvest for cowries, and get to know the people of a seaside village. Your farm is saved."
+   },
+   "languages": [
+    "en"
+   ],
+   "shelves": [
+    "money"
+   ],
+   "themes": [
+    "sierra-leone",
+    "money"
+   ],
+   "kolibri": {
+    "categories": [
+     "daily_life"
+    ],
+    "activities": [
+     "explore"
+    ]
+   },
+   "try_next": [
+    "bobo-na-mi"
+   ],
+   "repo_url": "https://github.com/togetherings-org/plenty-heaps",
+   "players": "solo",
+   "version": "0.1.0",
+   "color": "#3a683d",
+   "license": "Code: MIT. Art: Petixel packs, used under licence (not for reuse or AI training).",
+   "site": "https://faya.togetherings.org/plenty-heaps/",
+   "icon": "https://faya.togetherings.org/icons/plenty-heaps.svg"
+  },
+  {
+   "id": "smoke-signals",
+   "repo": "edugame-hub",
+   "kind": "game",
+   "category": "game",
+   "type": "server",
+   "title": {
+    "en": "Smoke Signals",
+    "fr": "Smoke Signals"
+   },
+   "subtitle": {
+    "en": "Drawing and guessing game",
+    "fr": "Jeu de dessin et de devinettes"
+   },
+   "description": {
+    "en": "Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end.",
+    "fr": "Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end."
+   },
+   "languages": [
+    "en"
+   ],
+   "shelves": [
+    "play"
+   ],
+   "themes": [],
+   "kolibri": {
+    "categories": [
+     "visual_art"
+    ],
+    "activities": [
+     "create"
+    ]
+   },
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/edugame-hub",
+   "players": "group",
+   "version": "0.2.0",
+   "color": "#475569",
+   "license": "MIT",
+   "icon": "https://faya.togetherings.org/icons/smoke-signals.svg"
+  },
+  {
+   "id": "talking-pages",
+   "repo": "talking-pages",
+   "kind": "game",
+   "category": "tool",
+   "type": "saved",
+   "title": {
+    "en": "Talking Pages",
+    "fr": "Talking Pages"
+   },
+   "subtitle": {
+    "en": "Read-along books",
+    "fr": "Livres lus à voix haute"
+   },
+   "description": {
+    "en": "Read a book while it is read to you. Each word lights up as it's spoken. Tap a word to hear it and see what it means.",
+    "fr": "Lis un livre pendant qu'on te le lit. Chaque mot s'allume quand il est prononcé. Touche un mot pour l'entendre et voir ce qu'il veut dire."
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "shelves": [
+    "reading"
+   ],
+   "themes": [
+    "sierra-leone"
+   ],
+   "kolibri": {
+    "categories": [
+     "reading_comprehension",
+     "literacy"
+    ],
+    "activities": [
+     "read",
+     "listen"
+    ]
+   },
+   "try_next": [
+    "sparkle"
+   ],
+   "repo_url": "https://github.com/togetherings-org/talking-pages",
+   "players": "solo",
+   "version": "0.2.1",
+   "color": "#1f2a5c",
+   "license": "MIT",
+   "site": "https://faya.togetherings.org/talking-pages/",
+   "icon": "https://faya.togetherings.org/icons/talking-pages.svg"
+  },
+  {
+   "id": "edugame-hub",
+   "repo": "edugame-hub",
+   "kind": "listing",
+   "category": "tool",
+   "type": "listing",
+   "title": {
+    "en": "Edugame Hub",
+    "fr": "Edugame Hub"
+   },
+   "subtitle": {
+    "en": "Games page with scoreboards",
+    "fr": "Page de jeux avec tableaux des scores"
+   },
+   "description": {
+    "en": "A games page with scoreboards, challenges, and games that play together, in Kolibri or on its own, even on a Raspberry Pi.",
+    "fr": "Une page de jeux avec tableaux des scores, défis, et jeux à plusieurs, dans Kolibri ou toute seule, même sur un Raspberry Pi."
+   },
+   "languages": [],
+   "shelves": [],
+   "themes": [],
+   "kolibri": {},
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/edugame-hub",
+   "site": "https://faya.togetherings.org/edugame-hub/"
+  },
+  {
+   "id": "calibre-web",
+   "repo": "calibre-web",
+   "kind": "listing",
+   "category": "tool",
+   "type": "listing",
+   "title": {
+    "en": "Calibre-Web with Talking Pages",
+    "fr": "Calibre-Web avec Talking Pages"
+   },
+   "subtitle": {
+    "en": "E-book library for a server",
+    "fr": "Bibliothèque de livres pour un serveur"
+   },
+   "description": {
+    "en": "An e-book library for your own server, a version of Calibre-Web that turns e-books and their narration into read-along books with Talking Pages.",
+    "fr": "Une bibliothèque de livres numériques pour votre propre serveur, une version de Calibre-Web qui fait de livres et de leur lecture enregistrée des livres lus à voix haute avec Talking Pages."
+   },
+   "languages": [],
+   "shelves": [],
+   "themes": [],
+   "kolibri": {},
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/calibre-web"
+  },
+  {
+   "id": "edugame-kit",
+   "repo": "edugame-kit",
+   "kind": "listing",
+   "category": "make",
+   "type": "listing",
+   "title": {
+    "en": "Edugame Kit",
+    "fr": "Edugame Kit"
+   },
+   "subtitle": {
+    "en": "",
+    "fr": ""
+   },
+   "description": {
+    "en": "Make a learning game once and play it in Kolibri, Moodle, RACHEL, Sugarizer, and Kiwix, with each learner's progress saved wherever they play.",
+    "fr": "Créez un jeu éducatif une fois, et jouez-y dans Kolibri, Moodle, RACHEL, Sugarizer et Kiwix, avec la progression de chacun enregistrée là où il joue."
+   },
+   "languages": [],
+   "shelves": [],
+   "themes": [],
+   "kolibri": {},
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/edugame-kit",
+   "site": "https://faya.togetherings.org/edugame-kit/"
+  },
+  {
+   "id": "edugame-template",
+   "repo": "edugame-template",
+   "kind": "listing",
+   "category": "make",
+   "type": "listing",
+   "title": {
+    "en": "Edugame Template",
+    "fr": "Edugame Template"
+   },
+   "subtitle": {
+    "en": "",
+    "fr": ""
+   },
+   "description": {
+    "en": "A starting point for your own game that you can change and publish on GitHub without installing anything.",
+    "fr": "Un point de départ pour votre propre jeu, à modifier et publier sur GitHub sans rien installer."
+   },
+   "languages": [],
+   "shelves": [],
+   "themes": [],
+   "kolibri": {},
+   "try_next": [],
+   "repo_url": "https://github.com/togetherings-org/edugame-template",
+   "site": "https://faya.togetherings.org/edugame-template/"
+  }
+ ]
+}

@@ -7,44 +7,52 @@ Leone, and for anyone else who wants them.
 
 **[See and play them all at faya.togetherings.org](https://faya.togetherings.org/)**
 
+<!-- lists:start (written by tools/make_profile.py from the website's catalogue: don't edit by hand) -->
+
+## Lessons
+
+| Lesson | What you learn | |
+|---|---|---|
+| **LIT: Lessons In Typing** | Learn to touch type, one lesson at a time. | [Play](https://faya.togetherings.org/lit/) · [Code](https://github.com/togetherings-org/lit) |
+| **Faya Digital Skills** | Learn to use phones and computers, step by step, on a pretend phone and computer: first steps, files, the web, and spotting scams. | [Play](https://faya.togetherings.org/digital-skills/) · [Code](https://github.com/togetherings-org/digital-skills) |
+| **WICK: Workshops in Clock Knowledge** | Learn to read a clock with hands, one step at a time. | [Play](https://faya.togetherings.org/wick/) · [Code](https://github.com/togetherings-org/wick) |
+| **Flame Music** | Learn to read music, from rhythms to notes on the staff and key signatures, and play what you read. | [Play](https://faya.togetherings.org/flame/) · [Code](https://github.com/togetherings-org/flame) |
+
 ## Games
 
-| Game | What you learn | |
+| Game | What you do | |
 |---|---|---|
-| **LIT** | Touch typing, one row of keys at a time | [Play](https://faya.togetherings.org/lit/) · [Code](https://github.com/togetherings-org/lit) |
-| **Singe Maps** | Countries, capitals, flags, and the physical world, on maps and a globe | [Play](https://faya.togetherings.org/singe/) · [Code](https://github.com/togetherings-org/singe) |
-| **WICK** | Telling the time on a clock with hands | [Play](https://faya.togetherings.org/wick/) · [Code](https://github.com/togetherings-org/wick) |
-| **Flame Music** | Reading music: notes, rhythms, and keys | [Play](https://faya.togetherings.org/flame/) · [Code](https://github.com/togetherings-org/flame) |
-| **Sparkle** | A daily word puzzle, in English and French | [Play](https://faya.togetherings.org/sparkle/) · [Code](https://github.com/togetherings-org/sparkle) |
-| **Bobo na Mi** | Word puzzles in Krio | [Play](https://faya.togetherings.org/bobo-na-mi/) · [Code](https://github.com/togetherings-org/bobo-na-mi) |
-| **Plenty Heaps** | Farming, growing, and selling | [Play](https://faya.togetherings.org/plenty-heaps/) · [Code](https://github.com/togetherings-org/plenty-heaps) |
-| **BeaconHunt** | Where in the world is this street? | [Code](https://github.com/togetherings-org/beacon-hunt) |
-| **Wiki BLAZE** | A race from one Wikipedia page to another, by its links | [Code](https://github.com/togetherings-org/edugame-hub) |
-| **Smoke Signals** | A drawing and guessing game for groups | [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Sparkle** | Guess the hidden word using letter clues. One new word a day, plus practice words. | [Play](https://faya.togetherings.org/sparkle/) · [Code](https://github.com/togetherings-org/sparkle) |
+| **Wiki BLAZE** | Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can. | [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Singe Maps** | Find regions, capitals, and flags on maps. | [Play](https://faya.togetherings.org/singe/) · [Code](https://github.com/togetherings-org/singe) |
+| **BeaconHunt** | Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in. | [Code](https://github.com/togetherings-org/beacon-hunt) |
+| **Bobo na Mi** | Push Krio words to change the rules, then reach the flag. A puzzle game inspired by Baba Is You. | [Play](https://faya.togetherings.org/bobo-na-mi/) · [Code](https://github.com/togetherings-org/bobo-na-mi) |
+| **Plenty Heaps** | Grow crops on heaps, sell your harvest for cowries, and get to know the people of a seaside village. Your farm is saved. | [Play](https://faya.togetherings.org/plenty-heaps/) · [Code](https://github.com/togetherings-org/plenty-heaps) |
+| **Smoke Signals** | Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end. | [Code](https://github.com/togetherings-org/edugame-hub) |
 
-BeaconHunt, Wiki BLAZE, and Smoke Signals play on an Edugame Hub server.
+Wiki BLAZE, BeaconHunt, and Smoke Signals play on an Edugame Hub server.
 
 ## Tools
 
 | Tool | What it does | |
 |---|---|---|
-| **Talking Pages** | Books you read and hear at the same time | [Try it](https://faya.togetherings.org/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
-| **Faya Digital Skills** | Lessons for using phones and computers, on a pretend phone and computer | [Try it](https://faya.togetherings.org/digital-skills/) · [Code](https://github.com/togetherings-org/digital-skills) |
+| **Talking Pages** | Read a book while it is read to you. Each word lights up as it's spoken. Tap a word to hear it and see what it means. | [Try it](https://faya.togetherings.org/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
+| **Edugame Hub** | A games page with scoreboards, challenges, and games that play together, in Kolibri or on its own, even on a Raspberry Pi. | [Learn more](https://faya.togetherings.org/edugame-hub/) · [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Calibre-Web with Talking Pages** | An e-book library for your own server, a version of Calibre-Web that turns e-books and their narration into read-along books with Talking Pages. | [Code](https://github.com/togetherings-org/calibre-web) |
 
-## Make your own games
+## Make your own
 
-- **[Edugame Kit](https://github.com/togetherings-org/edugame-kit):** make a learning game once and play it in
-  Kolibri, Moodle, RACHEL, and more, with each learner's progress saved wherever they play.
-- **[Edugame Template](https://github.com/togetherings-org/edugame-template):** a starting point for your own game,
-  ready to change and publish on GitHub without installing anything.
-- **[Edugame Hub](https://github.com/togetherings-org/edugame-hub):** a games page with scoreboards, for Kolibri or
-  on its own, and the home of games that play on a server.
+- **[Edugame Kit](https://github.com/togetherings-org/edugame-kit):** Make a learning game once and play it in Kolibri, Moodle, RACHEL, Sugarizer, and Kiwix, with each learner's progress saved wherever they play.
+- **[Edugame Template](https://github.com/togetherings-org/edugame-template):** A starting point for your own game that you can change and publish on GitHub without installing anything.
 
 Games made with Edugame Kit belong to the people who make them.
 
+<!-- lists:end -->
+
 ## Plans and ideas
 
-What we're working on and what's next: [togetherings-org/plans](https://github.com/togetherings-org/plans).
+What we're working on and what's next: the [roadmap](https://faya.togetherings.org/plans/), the
+[project board](https://github.com/orgs/togetherings-org/projects/1), and [togetherings-org/plans](https://github.com/togetherings-org/plans).
 
 ---
 
