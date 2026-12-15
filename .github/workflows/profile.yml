@@ -1,0 +1,82 @@
+# Keeps the lists on the organization's profile page (profile/README.md) in step with the website: Lessons, Games,
+# Tools, and Make your own, written by tools/make_profile.py from https://faya.togetherings.org/catalogue.json.
+# When they changed, it opens (or updates) a pull request for the owner to merge; nothing is pushed to main.
+#
+# It runs:
+#   * when the website has been built and published (its GitHub Pages workflow sends "site-built");
+#   * from the Actions tab: Profile lists > Run workflow;
+#   * when the generator itself changes on main.
+#
+# Uses the organization's "Togetherings plans" GitHub App (variable PLANS_APP_CLIENT_ID, secret
+# PLANS_APP_PRIVATE_KEY), which needs Contents and Pull requests: read and write.
+name: Profile lists
+
+on:
+  repository_dispatch:
+    types: [site-built]
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["tools/make_profile.py", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-lists
+  cancel-in-progress: true
+
+jobs:
+  update:
+    name: Update the lists
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the settings
+        id: ready
+        env:
+          CLIENT_ID: ${{ vars.PLANS_APP_CLIENT_ID }}
+          KEY: ${{ secrets.PLANS_APP_PRIVATE_KEY }}
+        run: |
+          if [ -z "$CLIENT_ID" ] || [ -z "$KEY" ]; then
+            echo "::notice::The organization needs the PLANS_APP_CLIENT_ID variable and the PLANS_APP_PRIVATE_KEY secret."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Make a token for this repository
+        id: token
+        if: steps.ready.outputs.ok == 'true'
+        uses: actions/create-github-app-token@v3.4.0
+        with:
+          client-id: ${{ vars.PLANS_APP_CLIENT_ID }}
+          private-key: ${{ secrets.PLANS_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - uses: actions/checkout@v7
+        if: steps.ready.outputs.ok == 'true'
+        with:
+          token: ${{ steps.token.outputs.token }}
+      - uses: actions/setup-python@v7
+        if: steps.ready.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+      - name: Write the lists
+        if: steps.ready.outputs.ok == 'true'
+        run: python tools/make_profile.py
+      - name: Open or update the pull request
+        if: steps.ready.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ steps.token.outputs.token }}
+          SLUG: ${{ steps.token.outputs.app-slug }}
+        run: |
+          if git diff --quiet; then echo "The profile page is already up to date."; exit 0; fi
+          id="$(gh api "/users/${SLUG}%5Bbot%5D" --jq .id)"
+          git config user.name "${SLUG}[bot]"
+          git config user.email "${id}+${SLUG}[bot]@users.noreply.github.com"
+          git switch -C profile-lists
+          git commit -qam "Profile: lists from the website's catalogue"
+          git push --force origin profile-lists
+          if [ -z "$(gh pr list --head profile-lists --state open --json number --jq '.[0].number')" ]; then
+            gh pr create --base main --head profile-lists --title "Profile: lists from the website" \
+              --body "The Lessons, Games, Tools, and Make your own lists on the profile page, written by \`tools/make_profile.py\` from https://faya.togetherings.org/catalogue.json after the website changed. Merge it to show them."
+          fi
