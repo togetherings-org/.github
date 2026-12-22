@@ -1,3 +1,5 @@
+<img src="https://faya.togetherings.org/brand/togetherings.svg" alt="" width="96" height="96">
+
 # Togetherings
 
 We make **Faya Games**: free learning games and tools that work without the internet. They run on old phones,
