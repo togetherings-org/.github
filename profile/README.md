@@ -13,9 +13,9 @@ Leone, and for anyone else who wants them.
 
 | Lesson | What you learn | |
 |---|---|---|
-| **LIT: Lessons In Typing** | Learn to touch type, one lesson at a time. | [Play](https://faya.togetherings.org/lit/) · [Code](https://github.com/togetherings-org/lit) |
+| **Lit Typing** | Learn to touch type, one lesson at a time. | [Play](https://faya.togetherings.org/lit/) · [Code](https://github.com/togetherings-org/lit) |
 | **Faya Digital Skills** | Learn to use phones and computers, step by step, on a pretend phone and computer: first steps, files, the web, and spotting scams. | [Play](https://faya.togetherings.org/digital-skills/) · [Code](https://github.com/togetherings-org/digital-skills) |
-| **WICK: Workshops in Clock Knowledge** | Learn to read a clock with hands, one step at a time. | [Play](https://faya.togetherings.org/wick/) · [Code](https://github.com/togetherings-org/wick) |
+| **Wick Clocks** | Learn to read a clock with hands, one step at a time. | [Play](https://faya.togetherings.org/wick/) · [Code](https://github.com/togetherings-org/wick) |
 | **Flame Music** | Learn to read music, from rhythms to notes on the staff and key signatures, and play what you read. | [Play](https://faya.togetherings.org/flame/) · [Code](https://github.com/togetherings-org/flame) |
 
 ## Games
@@ -23,14 +23,14 @@ Leone, and for anyone else who wants them.
 | Game | What you do | |
 |---|---|---|
 | **Sparkle** | Guess the hidden word using letter clues. One new word a day, plus practice words. | [Play](https://faya.togetherings.org/sparkle/) · [Code](https://github.com/togetherings-org/sparkle) |
-| **Wiki BLAZE** | Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can. | [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Wiki Blaze** | Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can. | [Code](https://github.com/togetherings-org/edugame-hub) |
 | **Singe Maps** | Find regions, capitals, and flags on maps. | [Play](https://faya.togetherings.org/singe/) · [Code](https://github.com/togetherings-org/singe) |
-| **BeaconHunt** | Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in. | [Code](https://github.com/togetherings-org/beacon-hunt) |
+| **Beacon Hunt** | Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in. | [Code](https://github.com/togetherings-org/beacon-hunt) |
 | **Bobo na Mi** | Push Krio words to change the rules, then reach the flag. A puzzle game inspired by Baba Is You. | [Play](https://faya.togetherings.org/bobo-na-mi/) · [Code](https://github.com/togetherings-org/bobo-na-mi) |
 | **Plenty Heaps** | Grow crops on heaps, sell your harvest for cowries, and get to know the people of a seaside village. Your farm is saved. | [Play](https://faya.togetherings.org/plenty-heaps/) · [Code](https://github.com/togetherings-org/plenty-heaps) |
 | **Smoke Signals** | Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end. | [Code](https://github.com/togetherings-org/edugame-hub) |
 
-Wiki BLAZE, BeaconHunt, and Smoke Signals play on an Edugame Hub server.
+Wiki Blaze, Beacon Hunt, and Smoke Signals play on an Edugame Hub server.
 
 ## Tools
 
