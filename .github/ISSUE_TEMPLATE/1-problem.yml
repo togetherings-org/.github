@@ -10,7 +10,7 @@ body:
     id: game
     attributes:
       label: Which game or tool?
-      description: For example LIT, Singe Maps, or Talking Pages. Add the lesson or map if you know it.
+      description: For example Lit Typing, Singe Maps, or Talking Pages. Add the lesson or map if you know it.
     validations:
       required: true
   - type: textarea
