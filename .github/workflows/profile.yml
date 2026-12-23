@@ -1,5 +1,5 @@
 # Keeps the lists on the organization's profile page (profile/README.md) in step with the website: Lessons, Games,
-# Tools, and Make your own, written by tools/make_profile.py from https://faya.togetherings.org/catalogue.json.
+# Tools, and Make your own, written by tools/make_profile.py from https://faya.games/catalogue.json.
 # When they changed, it opens (or updates) a pull request for the owner to merge; nothing is pushed to main.
 #
 # It runs:
@@ -78,5 +78,5 @@ jobs:
           git push --force origin profile-lists
           if [ -z "$(gh pr list --head profile-lists --state open --json number --jq '.[0].number')" ]; then
             gh pr create --base main --head profile-lists --title "Profile: lists from the website" \
-              --body "The Lessons, Games, Tools, and Make your own lists on the profile page, written by \`tools/make_profile.py\` from https://faya.togetherings.org/catalogue.json after the website changed. Merge it to show them."
+              --body "The Lessons, Games, Tools, and Make your own lists on the profile page, written by \`tools/make_profile.py\` from https://faya.games/catalogue.json after the website changed. Merge it to show them."
           fi

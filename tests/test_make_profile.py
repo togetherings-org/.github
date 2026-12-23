@@ -24,12 +24,12 @@ class ListsTest(unittest.TestCase):
 
     def test_rows_and_links(self):
         self.assertIn("| **LIT: Lessons In Typing** | Learn to touch type, one lesson at a time. | "
-                      "[Play](https://faya.togetherings.org/lit/) · [Code](https://github.com/togetherings-org/lit) |",
+                      "[Play](https://faya.games/lit/) · [Code](https://github.com/togetherings-org/lit) |",
                       self.text)
-        self.assertIn("[Try it](https://faya.togetherings.org/talking-pages/)", self.text)       # a tool
-        self.assertIn("[Learn more](https://faya.togetherings.org/edugame-hub/)", self.text)     # a listing
+        self.assertIn("[Try it](https://faya.games/talking-pages/)", self.text)       # a tool
+        self.assertIn("[Learn more](https://faya.games/edugame-hub/)", self.text)     # a listing
         self.assertIn("| **Wiki BLAZE** |", self.text)
-        self.assertNotIn("[Play](https://faya.togetherings.org/wiki-blaze/", self.text)          # no site of its own
+        self.assertNotIn("[Play](https://faya.games/wiki-blaze/", self.text)          # no site of its own
 
     def test_server_games_note(self):
         self.assertIn("Wiki BLAZE, BeaconHunt, and Smoke Signals play on an Edugame Hub server.", self.text)

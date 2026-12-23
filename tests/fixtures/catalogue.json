@@ -1,6 +1,6 @@
 {
  "name": "Faya Games",
- "url": "https://faya.togetherings.org/",
+ "url": "https://faya.games/",
  "categories": [
   {
    "id": "lesson",
@@ -164,7 +164,7 @@
    "version": "0.26.0",
    "color": "#1c3557",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/lit/"
+   "site": "https://faya.games/lit/"
   },
   {
    "id": "digital-skills",
@@ -210,8 +210,8 @@
    "version": "0.7.0",
    "color": "#1e6b46",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/digital-skills/",
-   "icon": "https://faya.togetherings.org/icons/digital-skills.svg"
+   "site": "https://faya.games/digital-skills/",
+   "icon": "https://faya.games/icons/digital-skills.svg"
   },
   {
    "id": "wick",
@@ -253,8 +253,8 @@
    "version": "0.1.1",
    "color": "#b5541c",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/wick/",
-   "icon": "https://faya.togetherings.org/icons/wick.svg"
+   "site": "https://faya.games/wick/",
+   "icon": "https://faya.games/icons/wick.svg"
   },
   {
    "id": "flame",
@@ -297,8 +297,8 @@
    "version": "0.6.0",
    "color": "#c2410c",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/flame/",
-   "icon": "https://faya.togetherings.org/icons/flame.svg"
+   "site": "https://faya.games/flame/",
+   "icon": "https://faya.games/icons/flame.svg"
   },
   {
    "id": "sparkle",
@@ -343,8 +343,8 @@
    "version": "0.2.0",
    "color": "#007A58",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/sparkle/",
-   "icon": "https://faya.togetherings.org/icons/sparkle.svg"
+   "site": "https://faya.games/sparkle/",
+   "icon": "https://faya.games/icons/sparkle.svg"
   },
   {
    "id": "wiki-blaze",
@@ -390,7 +390,7 @@
    "version": "0.2.0",
    "color": "#c2410c",
    "license": "MIT",
-   "icon": "https://faya.togetherings.org/icons/wiki-blaze.svg"
+   "icon": "https://faya.games/icons/wiki-blaze.svg"
   },
   {
    "id": "singe",
@@ -443,8 +443,8 @@
    "version": "0.7.1",
    "color": "#2d5d8a",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/singe/",
-   "icon": "https://faya.togetherings.org/icons/singe.svg"
+   "site": "https://faya.games/singe/",
+   "icon": "https://faya.games/icons/singe.svg"
   },
   {
    "id": "beacon-hunt",
@@ -488,7 +488,7 @@
    "players": "solo",
    "version": "0.1.0",
    "color": "#f5a524",
-   "icon": "https://faya.togetherings.org/icons/beacon-hunt.svg"
+   "icon": "https://faya.games/icons/beacon-hunt.svg"
   },
   {
    "id": "bobo-na-mi",
@@ -535,8 +535,8 @@
    "version": "0.2.0",
    "color": "#ff7eb6",
    "license": "Code: MIT. Art: Petixel packs, used under licence (not for reuse or AI training).",
-   "site": "https://faya.togetherings.org/bobo-na-mi/",
-   "icon": "https://faya.togetherings.org/icons/bobo-na-mi.svg"
+   "site": "https://faya.games/bobo-na-mi/",
+   "icon": "https://faya.games/icons/bobo-na-mi.svg"
   },
   {
    "id": "plenty-heaps",
@@ -582,8 +582,8 @@
    "version": "0.1.0",
    "color": "#3a683d",
    "license": "Code: MIT. Art: Petixel packs, used under licence (not for reuse or AI training).",
-   "site": "https://faya.togetherings.org/plenty-heaps/",
-   "icon": "https://faya.togetherings.org/icons/plenty-heaps.svg"
+   "site": "https://faya.games/plenty-heaps/",
+   "icon": "https://faya.games/icons/plenty-heaps.svg"
   },
   {
    "id": "smoke-signals",
@@ -624,7 +624,7 @@
    "version": "0.2.0",
    "color": "#475569",
    "license": "MIT",
-   "icon": "https://faya.togetherings.org/icons/smoke-signals.svg"
+   "icon": "https://faya.games/icons/smoke-signals.svg"
   },
   {
    "id": "talking-pages",
@@ -672,8 +672,8 @@
    "version": "0.2.1",
    "color": "#1f2a5c",
    "license": "MIT",
-   "site": "https://faya.togetherings.org/talking-pages/",
-   "icon": "https://faya.togetherings.org/icons/talking-pages.svg"
+   "site": "https://faya.games/talking-pages/",
+   "icon": "https://faya.games/icons/talking-pages.svg"
   },
   {
    "id": "edugame-hub",
@@ -699,7 +699,7 @@
    "kolibri": {},
    "try_next": [],
    "repo_url": "https://github.com/togetherings-org/edugame-hub",
-   "site": "https://faya.togetherings.org/edugame-hub/"
+   "site": "https://faya.games/edugame-hub/"
   },
   {
    "id": "calibre-web",
@@ -750,7 +750,7 @@
    "kolibri": {},
    "try_next": [],
    "repo_url": "https://github.com/togetherings-org/edugame-kit",
-   "site": "https://faya.togetherings.org/edugame-kit/"
+   "site": "https://faya.games/edugame-kit/"
   },
   {
    "id": "edugame-template",
@@ -776,7 +776,7 @@
    "kolibri": {},
    "try_next": [],
    "repo_url": "https://github.com/togetherings-org/edugame-template",
-   "site": "https://faya.togetherings.org/edugame-template/"
+   "site": "https://faya.games/edugame-template/"
   }
  ]
 }
