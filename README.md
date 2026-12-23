@@ -4,7 +4,7 @@ The togetherings-org organization's shared files:
 
 - **`profile/README.md`**: the organization's profile page on GitHub. Its introduction and "Plans and ideas" are
   written by hand. The **Lessons, Games, Tools, and Make your own** lists between the two `lists:` markers are
-  written by `tools/make_profile.py` from the website's catalogue (https://faya.togetherings.org/catalogue.json),
+  written by `tools/make_profile.py` from the website's catalogue (https://faya.games/catalogue.json),
   so the page always says what the website says. Never edit them by hand: change the game (its manifest's
   `catalogue` section) or the website's `catalogue.json`, and the lists follow.
 - **`.github/ISSUE_TEMPLATE/`**: the issue forms every repository uses unless it has its own (report a problem,

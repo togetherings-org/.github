@@ -35,7 +35,7 @@ body:
       label: Where were you playing?
       multiple: true
       options:
-        - On the website (faya.togetherings.org)
+        - On the website (faya.games)
         - In Kolibri
         - On an Edugame Hub games page
         - In Moodle or another learning system

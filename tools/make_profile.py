@@ -1,6 +1,6 @@
 """Write the lists on the organization's profile page (profile/README.md) from the website's catalogue.
 
-    python tools/make_profile.py                                   read https://faya.togetherings.org/catalogue.json
+    python tools/make_profile.py                                   read https://faya.games/catalogue.json
     python tools/make_profile.py --catalogue tests/fixtures/catalogue.json
     python tools/make_profile.py --check                           exit 1 if the page isn't up to date
 
@@ -16,7 +16,7 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CATALOGUE_URL = "https://faya.togetherings.org/catalogue.json"
+CATALOGUE_URL = "https://faya.games/catalogue.json"
 START = "<!-- lists:start (written by tools/make_profile.py from the website's catalogue: don't edit by hand) -->"
 END = "<!-- lists:end -->"
 
