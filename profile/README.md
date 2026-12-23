@@ -52,8 +52,8 @@ Games made with Edugame Kit belong to the people who make them.
 
 ## Plans and ideas
 
-What we're working on and what's next: the [roadmap](https://faya.togetherings.org/plans/), the
-[project board](https://github.com/orgs/togetherings-org/projects/1), and [togetherings-org/plans](https://github.com/togetherings-org/plans).
+What we're working on and what's next: the [plans page](https://faya.togetherings.org/plans/), made from
+the issues of every repository, and [togetherings-org/plans](https://github.com/togetherings-org/plans).
 
 ---
 
