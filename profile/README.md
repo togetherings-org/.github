@@ -39,7 +39,8 @@ Wiki Blaze, Beacon Hunt, and Smoke Signals play on an Edugame Hub server.
 | **Talking Pages** | Read a book while it is read to you. Each word lights up as it's spoken. Tap a word to hear it and see what it means. | [Try it](https://faya.games/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
 | **Edugame Hub** | A games page with scoreboards, challenges, and games that play together, in Kolibri or on its own, even on a Raspberry Pi. | [Learn more](https://faya.games/edugame-hub/) · [Code](https://github.com/togetherings-org/edugame-hub) |
 | **Calibre-Web with Talking Pages** | An e-book library for your own server, a version of Calibre-Web that turns e-books and their narration into read-along books with Talking Pages. | [Code](https://github.com/togetherings-org/calibre-web) |
-| **Faya Timetables** | Make a school's timetables on a phone or a computer, with or without the internet: enter the week, subjects, teachers, and classes, share the classes out between the teachers, and save a file that FET can open. Making the timetables themselves comes next. | [Learn more](https://faya.games/timetables/) · [Code](https://github.com/togetherings-org/timetables) |
+| **Faya Timetables** | Make a school's timetables on a phone or a computer, with or without the internet: enter the week, subjects, teachers, and classes, share the classes out between the teachers, add rules, and make and print the timetable. It opens and saves FET's files. | [Learn more](https://faya.games/timetables/) · [Code](https://github.com/togetherings-org/timetables) |
+| **Faya Spot** | Turns an Internet-in-a-Box into a Faya Spot: a small computer that shares games, books, and lessons over its own Wi-Fi, with no internet needed. | [Learn more](https://faya.games/faya-spot/) · [Code](https://github.com/togetherings-org/faya-spot) |
 
 ## Make your own
 
