@@ -23,12 +23,12 @@ Leone, and for anyone else who wants them.
 | Game | What you do | |
 |---|---|---|
 | **Sparkle** | Guess the hidden word using letter clues. One new word a day, plus practice words. | [Play](https://faya.games/sparkle/) · [Code](https://github.com/togetherings-org/sparkle) |
-| **Wiki Blaze** | Browsing Links A-to-Z Exploration: get from one Wikipedia article to another by following links, in as few links as you can. | [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Wiki Blaze** | Get from one Wikipedia article to another by following links, in as few links as you can. | [Code](https://github.com/togetherings-org/edugame-hub) |
 | **Singe Maps** | Find regions, capitals, and flags on maps. | [Play](https://faya.games/singe/) · [Code](https://github.com/togetherings-org/singe) |
 | **Beacon Hunt** | Look at a street photo from somewhere in the world and find the country, or the exact place, it was taken in. | [Code](https://github.com/togetherings-org/beacon-hunt) |
 | **Bobo na Mi** | Push Krio words to change the rules, then reach the flag. A puzzle game inspired by Baba Is You. | [Play](https://faya.games/bobo-na-mi/) · [Code](https://github.com/togetherings-org/bobo-na-mi) |
 | **Plenty Heaps** | Grow crops on heaps, sell your harvest for cowries, and get to know the people of a seaside village. Your farm is saved. | [Play](https://faya.games/plenty-heaps/) · [Code](https://github.com/togetherings-org/plenty-heaps) |
-| **Smoke Signals** | Sketches Morph Oddly, Kindling Excitement: write something, draw it, guess it, and pass it on. See how far each idea drifts by the end. | [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Smoke Signals** | Write something, draw it, guess it, and pass it on. See how far each idea drifts by the end. | [Code](https://github.com/togetherings-org/edugame-hub) |
 
 Wiki Blaze, Beacon Hunt, and Smoke Signals play on an Edugame Hub server.
 
@@ -38,8 +38,10 @@ Wiki Blaze, Beacon Hunt, and Smoke Signals play on an Edugame Hub server.
 |---|---|---|
 | **Talking Pages** | Read a book while it is read to you. Each word lights up as it's spoken. Tap a word to hear it and see what it means. | [Try it](https://faya.games/talking-pages/) · [Code](https://github.com/togetherings-org/talking-pages) |
 | **Edugame Hub** | A games page with scoreboards, challenges, and games that play together, in Kolibri or on its own, even on a Raspberry Pi. | [Learn more](https://faya.games/edugame-hub/) · [Code](https://github.com/togetherings-org/edugame-hub) |
+| **Kolibri dark theme** | A light, dark, or auto theme for Kolibri, chosen by each person and kept with their account. Made by Togetherings, not by the makers of Kolibri. | [Code](https://github.com/togetherings-org/kolibri-dark-theme) |
 | **Calibre-Web with Talking Pages** | An e-book library for your own server, a version of Calibre-Web that turns e-books and their narration into read-along books with Talking Pages. | [Code](https://github.com/togetherings-org/calibre-web) |
 | **Faya Timetables** | Make a school's timetables on a phone or a computer, with or without the internet: enter the week, subjects, teachers, and classes, share the classes out between the teachers, add rules, and make and print the timetable. It opens and saves FET's files. | [Learn more](https://faya.games/timetables/) · [Code](https://github.com/togetherings-org/timetables) |
+| **BentoPDF offline** | Merge, split, edit, sign, and fill in PDFs in a browser, from your own server, with no internet needed. Our own build of BentoPDF, not the official app. | [Code](https://github.com/togetherings-org/bentopdf-offline) |
 | **Faya Spot** | Turns an Internet-in-a-Box into a Faya Spot: a small computer that shares games, books, and lessons over its own Wi-Fi, with no internet needed. | [Learn more](https://faya.games/faya-spot/) · [Code](https://github.com/togetherings-org/faya-spot) |
 
 ## Make your own
